@@ -1,54 +1,46 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=080B12&height=180&section=header&text=E%20R%20N%20I%20S&fontSize=65&fontColor=E6F1FF&fontAlignY=45&desc=INDEPENDENT%20MIND%20%2F%2F%20DEVELOPER%20IN%20PROGRESS&descSize=11&descAlignY=75&animation=fadeIn" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050014,25:25005C,55:6C00FF,80:00D9FF,100:050014&text=E%20R%20N%20I%20S&fontSize=85&fontColor=FFFFFF&fontAlignY=48&stroke=00D9FF&strokeWidth=1&animation=fadeIn"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=22&duration=1800&pause=500&color=00E5FF&center=true&vCenter=true&width=650&lines=%3C+WELCOME+TO+MY+DIMENSION+%2F%3E;INITIALIZING+ERNIS.EXE...;CREATIVE+MIND+%7C+FUTURE+DEVELOPER;THINK+BEYOND+THE+CODE;REALITY+IS+JUST+ANOTHER+INTERFACE" />
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Space+Mono&size=17&duration=3500&pause=900&color=5CE1E6&center=true&vCenter=true&width=500&lines=DESIGNING+MY+OWN+FUTURE.;THINK+%2F%2F+CREATE+%2F%2F+REPEAT.;STILL+LEARNING.+NEVER+STATIC." />
-
-<br/>
-
-`KELDIBEKOV-10` &nbsp; / &nbsp; `KYRGYZSTAN` 🇰🇬
+<img src="https://komarev.com/ghpvc/?username=keldibekov-10&label=VISITORS&color=7B2FFF&style=for-the-badge"/>
 
 </div>
 
 ---
 
-### 〔 01 — THE PERSON 〕
+<div align="center">
 
-**I don't follow the standard. I build my own path.**
+# 𝙒𝙃𝙊 𝘼𝙈 𝙄 ?
+
+### `01 / IDENTITY`
+
+**ER﻿NIS KELDIBEKOV**
+
+`KELDIBEKOV-10` // `KYRGYZSTAN 🇰🇬`
+
+*Not here to copy. Here to create.*
+
+</div>
 
 ```text
-NAME       Ernis Keldibekov
-IDENTITY   Developer in progress
-ORIGIN     Kyrgyzstan
-FOCUS      Code / Design / Technology
-PHILOSOPHY Learn. Experiment. Evolve.
+╔══════════════════════════════════╗
+║       SYSTEM PROFILE : 2077      ║
+╠══════════════════════════════════╣
+║  NAME     : ERNIS                ║
+║  STATUS   : LEARNING             ║
+║  MISSION  : CREATE THE FUTURE    ║
+║  MODE     : CREATIVE             ║
+║  ENERGY   : 100%                 ║
+╚══════════════════════════════════╝
 ```
 
-### 〔 02 — SELECTED TOOLS 〕
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode&theme=dark"/>
-</p>
-
-### 〔 03 — DIGITAL FOOTPRINT 〕
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=keldibekov-10&show_icons=true&hide_border=true&bg_color=080B12&title_color=5CE1E6&text_color=E6F1FF&icon_color=5CE1E6"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keldibekov-10&layout=compact&hide_border=true&bg_color=080B12&title_color=5CE1E6&text_color=E6F1FF"/>
-
-</div>
-
-### 〔 04 — THE PRINCIPLE 〕
-
-<div align="center">
-
-**「 CREATE SOMETHING THAT DIDN'T EXIST YESTERDAY 」**
-
-`NO LIMITS // NO SHORTCUTS // JUST PROGRESS`
+<img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=10&duration=2500&pause=800&color=B967FF&center=true&vCenter=true&width=500&lines=LOADING+NEW+SKILLS...;UPGRADING+MY+MIND...;BUILDING+MY+FUTURE..." />
 
 </div>
 
@@ -56,6 +48,36 @@ PHILOSOPHY Learn. Experiment. Evolve.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=080B12&height=65&section=footer&text=END%20OF%20FILE&fontSize=15&fontColor=5CE1E6"/>
+# 𝙏𝙀𝘾𝙃 // 𝘼𝙍𝙎𝙀𝙉𝘼𝙇
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark&perline=4"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# 𝘿𝙄𝙂𝙄𝙏𝘼𝙇 // 𝙎𝙏𝘼𝙏𝙎
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=keldibekov-10&show_icons=true&hide_border=true&bg_color=080014&title_color=00E5FF&icon_color=BD00FF&text_color=FFFFFF&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keldibekov-10&layout=compact&hide_border=true&bg_color=080014&title_color=00E5FF&text_color=FFFFFF"/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=keldibekov-10&theme=midnight-purple&hide_border=true&background=080014&ring=00E5FF&fire=BD00FF&currStreakLabel=00E5FF"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# 𝙏𝙃𝙀 // 𝙉𝙀𝙓𝙏 // 𝙇𝙀𝙑𝙀𝙇
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=18&duration=2000&pause=600&color=BD00FF&center=true&vCenter=true&width=600&lines=KEEP+BUILDING.;KEEP+EXPLORING.;KEEP+EVOLVING.;THE+FUTURE+IS+MINE." />
+
+### `DREAM // CODE // CONQUER`
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050014,50:6C00FF,100:00D9FF&height=150&section=footer&animation=fadeIn"/>
 
 </div>
