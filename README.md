@@ -1,66 +1,54 @@
+ <div align="center">
 
-# 🌌 ERNIS | DEVELOPER
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:6A00F5,100:00D4FF&height=220&section=header&text=ERNIS%20KELDIBEKOV&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descAlignY=58&descSize=16" width="100%"/>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6A00F5,100:00D4FF&height=200&section=header&text=HELLO,%20I'M%20ERNIS&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
-
-### 💻 Beginner Developer
-*Building my future, one line of code at a time.*
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=00D4FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;I+love+coding;Learning+something+new+every+day)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=600&lines=HELLO%2C+WORLD!;I+AM+ERNIS+%F0%9F%91%8B;BEGINNER+DEVELOPER;FUTURE+SOFTWARE+ENGINEER;NEVER+STOP+LEARNING+%F0%9F%9A%80" />
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 👾 ABOUT ME
 
-- 🚀 My name is **Ernis**
-- 🌱 Currently learning Web Development
-- 💡 Interested in programming and technology
-- 🎯 My dream is to become a professional developer
-- ⚡ Never stop learning!
+```yaml
+Name: Ernis Keldibekov
+Username: keldibekov-10
+Location: Kyrgyzstan 🇰🇬
+Role: Beginner Developer
+Mindset: Always Learning
+Goal: Become a Professional Developer
+```
 
-## 🛠️ MY TECH STACK
+## ⚡ TECHNOLOGIES
 
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" />
+</p>
 
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=keldibekov-10&show_icons=true&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=keldibekov-10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=00E5FF&icon_color=BD00FF"/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=keldibekov-10&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keldibekov-10&layout=compact&theme=tokyonight&hide_border=true&bg_color=090014"/>
 
 </div>
 
-## 🎯 MY GOALS
-
-- [x] Create my GitHub profile
-- [x] Start learning programming
-- [ ] Master HTML & CSS
-- [ ] Learn JavaScript
-- [ ] Build amazing projects
-- [ ] Become a professional developer
-
----
+## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
-### 🌟 THANKS FOR VISITING!
+<img src="https://raw.githubusercontent.com/keldibekov-10/keldibekov-10/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
-**"Dream big. Code bigger."** 🚀
+</div>
 
-![Profile Views](https://komarev.com/ghpvc/?username=keldibekov-10&color=blueviolet&style=for-the-badge)
+## 🌌 MY PHILOSOPHY
+
+<div align="center">
+
+### `DREAM IT. CODE IT. BUILD IT.`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:6A00F5,100:090014&height=120&section=footer" width="100%"/>
 
 </div>
