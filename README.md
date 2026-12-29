@@ -1,76 +1,110 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8F6F1,100:EEEAE2&height=35&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8F7F3,100:F0EEE8&height=38" width="100%"/>
 
-<sub>✳ &nbsp; PERSONAL SPACE &nbsp; · &nbsp; KYRGYZSTAN &nbsp; · &nbsp; 2026</sub>
+<table>
+<tr>
+<td align="left" width="25%">
+<sub>ERNIS®</sub>
+</td>
+<td align="center" width="50%">
+<sub>PORTFOLIO &nbsp; · &nbsp; ABOUT &nbsp; · &nbsp; PROJECTS</sub>
+</td>
+<td align="right" width="25%">
+<sub>KYRGYZSTAN ↗</sub>
+</td>
+</tr>
+</table>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=48&duration=3500&pause=1200&color=191919&center=true&vCenter=true&width=750&height=115&lines=A+clearer+vision;A+creative+mind;A+different+perspective." />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=500&size=52&duration=4000&pause=1200&color=171717&center=true&vCenter=true&width=850&height=125&lines=A+clearer+vision.;A+creative+mind.;A+brighter+digital+world." />
 
-<p>
-  Exploring technology,<br/>
-  creating experiences,<br/>
-  and turning ideas into reality.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&size=15&duration=3500&pause=1200&color=777777&center=true&vCenter=true&width=600&lines=I+create+digital+experiences+with+purpose.;Exploring+design%2C+technology+and+new+ideas." />
+
+<br/><br/>
+
+<table>
+<tr>
+<td width="25%" align="center" valign="middle">
+
+<img src="https://img.shields.io/badge/01-IDEAS-EEECE6?style=for-the-badge&labelColor=EEECE6&color=EEECE6"/>
+
+<br/><br/>
+
+**Turn thoughts into progress.**
+
+<sub>Capture · Create</sub>
+
+</td>
+<td width="50%" align="center">
+
+<img src="https://github.com/keldibekov-10.png" width="310" alt="Ernis profile portrait"/>
 
 <br/>
 
-<img src="https://github.com/keldibekov-10.png" width="230" style="border-radius:50%;" />
+<sub>ERNIS KELDIBEKOV · CREATIVE DEVELOPER</sub>
+
+</td>
+<td width="25%" align="center" valign="middle">
+
+<img src="https://img.shields.io/badge/02-FOCUS-EEECE6?style=for-the-badge&labelColor=EEECE6&color=EEECE6"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=23&duration=3000&pause=1200&color=555555&center=true&vCenter=true&width=500&lines=Hello%2C+I'm+Ernis.;Developer+in+progress.;Always+creating." />
+**Build something meaningful.**
+
+<sub>Design · Develop</sub>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-<sub>DESIGN &nbsp; · &nbsp; DEVELOPMENT &nbsp; · &nbsp; CREATIVITY</sub>
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=22&duration=3500&pause=1200&color=777777&center=true&vCenter=true&width=550&lines=Less+chaos.;More+clarity.;More+creative+possibilities." />
 
 <br/><br/>
+
+<img src="https://img.shields.io/badge/SCROLL_TO_EXPLORE-191919?style=flat-square&labelColor=191919&color=191919"/>
 
 </div>
 
 ---
 
-<div align="center">
-
-### A LITTLE ABOUT ME
-
-*Less noise. More meaning.*
-
-</div>
-
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="55%" valign="top">
 
-**01 / FOCUS**
+## A little about me
 
-Web Development
+I'm **Ernis Keldibekov**.
 
-</td>
-<td width="50%" align="center">
+An aspiring developer interested in building beautiful websites, exploring modern technologies and creating useful digital experiences.
 
-**02 / MINDSET**
-
-Always Learning
+My approach is simple: combine creativity, functionality and attention to detail.
 
 </td>
-</tr>
-<tr>
-<td width="50%" align="center">
+<td width="45%" valign="top">
 
-**03 / INTEREST**
+## Currently
 
-Creative Design
+**Learning**
 
-</td>
-<td width="50%" align="center">
+HTML · CSS · JavaScript
 
-**04 / LOCATION**
+**Exploring**
 
-Kyrgyzstan
+Web Design & UI
+
+**Building**
+
+Personal projects
+
+**Based in**
+
+Kyrgyzstan 🇰🇬
 
 </td>
 </tr>
@@ -80,50 +114,44 @@ Kyrgyzstan
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=27&duration=3000&pause=1000&color=292929&center=true&vCenter=true&width=500&lines=Tools+of+my+craft.;Technology+I+explore." />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=32&duration=3500&pause=1000&color=292929&center=true&vCenter=true&width=550&lines=Designed+to+create.;Built+to+explore." />
+
+<sub>THE TOOLS BEHIND MY IDEAS</sub>
 
 <br/><br/>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=light&perline=6"/>
 
-<br/><br/>
-
-<sub>LEARNING · BUILDING · IMPROVING</sub>
-
 </div>
 
 ---
 
-<div align="center">
+## Selected projects
 
-### SELECTED PROJECTS
-
-*Ideas made tangible.*
-
-</div>
+<sub>A COLLECTION OF THINGS I'M BUILDING</sub>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01.
+<img src="https://img.shields.io/badge/PROJECT_01-LOGISTICS-EEECE6?style=flat-square&labelColor=EEECE6&color=777777"/>
 
-**CARGO**
+### Cargo
 
-A modern cargo and logistics website.
+A modern digital experience for cargo and logistics services.
 
-`WEB DEVELOPMENT`
+**Focus:** Web Development
 
 </td>
 <td width="50%" valign="top">
 
-### 02.
+<img src="https://img.shields.io/badge/PROJECT_02-CREATIVE-EEECE6?style=flat-square&labelColor=EEECE6&color=777777"/>
 
-**CREATIVE WORKS**
+### Creative Lab
 
-Exploring modern web experiences and interfaces.
+Experiments with modern interfaces, layouts and interactive details.
 
-`EXPERIMENTAL DESIGN`
+**Focus:** Design & Development
 
 </td>
 </tr>
@@ -133,26 +161,24 @@ Exploring modern web experiences and interfaces.
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=27&duration=3000&pause=1000&color=292929&center=true&vCenter=true&width=500&lines=My+GitHub+journey.;A+work+in+progress." />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=30&duration=3500&pause=1000&color=292929&center=true&vCenter=true&width=550&lines=Every+detail+matters.;Every+commit+tells+a+story." />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=keldibekov-10&show_icons=true&hide_border=true&bg_color=F8F6F1&title_color=292929&icon_color=8C8275&text_color=555555" width="95%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=keldibekov-10&show_icons=true&hide_border=true&bg_color=F8F7F3&title_color=292929&icon_color=999080&text_color=555555" width="90%"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=keldibekov-10&bg_color=F8F6F1&color=555555&line=9B8D7B&point=292929&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=keldibekov-10&bg_color=F8F7F3&color=555555&line=999080&point=292929&area=true&hide_border=true" width="100%"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=25&duration=3500&pause=1000&color=292929&center=true&vCenter=true&width=500&lines=Stay+curious.;Create+with+purpose.;Keep+moving+forward." />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=28&duration=3500&pause=1200&color=292929&center=true&vCenter=true&width=650&lines=Less+chaos.+More+clarity.;Thanks+for+being+here." />
 
 <br/><br/>
 
-<sub>THANK YOU FOR VISITING MY SPACE.</sub>
+<sub>ERNIS KELDIBEKOV® &nbsp; · &nbsp; INDEPENDENTLY CREATING</sub>
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8F6F1,100:DDD6CA&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8F7F3,100:E6E2D9&height=120&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
