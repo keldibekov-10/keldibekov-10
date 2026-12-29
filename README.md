@@ -1,112 +1,122 @@
+&#x20;\<div align="center">
 
-<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FFFFFF,50\:E9EDFF,100\:FFFFFF&height=230&section=header&text=ERNIS%20KELDIBEKOV&fontSize=48&fontColor=191919&fontAlignY=43&animation=twinkling&desc=INDEPENDENT%20DEVELOPER%20%2F%20CREATIVE%20MIND&descSize=13&descColor=315BDB&descAlignY=65](https://capsule-render.vercel.app/api?type=waving\&color=0\:FFFFFF,50\:E9EDFF,100\:FFFFFF\&height=230\&section=header\&text=ERNIS%20KELDIBEKOV\&fontSize=48\&fontColor=191919\&fontAlignY=43\&animation=twinkling\&desc=INDEPENDENT%20DEVELOPER%20%2F%20CREATIVE%20MIND\&descSize=13\&descColor=315BDB\&descAlignY=65)" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:080B18,30:172554,65:4F46E5,100:080B18&text=ERNIS&fontSize=90&fontColor=FFFFFF&fontAlignY=40&animation=twinkling" width="100%" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=21&duration=1700&pause=650&color=315BDB&center=true&vCenter=true&width=700&lines=THINK+BEYOND+THE+ORDINARY.;DESIGN+WITH+PURPOSE.;BUILD+WITH+PASSION.;WELCOME+TO+MY+WORLD](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=21\&duration=1700\&pause=650\&color=315BDB\&center=true\&vCenter=true\&width=700\&lines=THINK+BEYOND+THE+ORDINARY.;DESIGN+WITH+PURPOSE.;BUILD+WITH+PASSION.;WELCOME+TO+MY+WORLD)." />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=700&color=818CF8&center=true&vCenter=true&width=650&lines=HELLO%2C+I'M+ERNIS;WELCOME+TO+MY+WORLD;DEVELOPER+IN+PROGRESS;DREAM+%E2%80%A2+DESIGN+%E2%80%A2+DEVELOP" />
+\<br/>
 
-<br/>
+\<sub>KYRGYZSTAN · WEB DEVELOPMENT · CREATIVE TECHNOLOGY\</sub>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&size=15&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=500&lines=Creating+digital+experiences.;Learning+every+day.;Building+something+different." />
+\<br/>\<br/>
 
-<br/><br/>
+\<img src="[https://img.shields.io/badge/STATUS-CREATING-191919?style=flat-square&labelColor=FFFFFF&color=315BDB](https://img.shields.io/badge/STATUS-CREATING-191919?style=flat-square\&labelColor=FFFFFF\&color=315BDB)" /> \<img src="[https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-191919?style=flat-square&labelColor=FFFFFF&color=F07848](https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-191919?style=flat-square\&labelColor=FFFFFF\&color=F07848)" />
 
-<img src="https://img.shields.io/badge/DEVELOPER-8B5CF6?style=for-the-badge&labelColor=101322" />
-<img src="https://img.shields.io/badge/KYRGYZSTAN-6366F1?style=for-the-badge&labelColor=101322" />
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=1000&color=818CF8&center=true&vCenter=true&width=500&lines=%5B+01+%5D+ABOUT+ME" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=23&duration=2200&pause=800&color=191919&center=true&vCenter=true&width=500&lines=01.+THE+PERSON;02.+THE+PROCESS;03.+THE+VISION](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=23\&duration=2200\&pause=800\&color=191919\&center=true\&vCenter=true\&width=500\&lines=01.+THE+PERSON;02.+THE+PROCESS;03.+THE+VISION)" />
 
-</div>
+\</div>
 
-<div align="center">
+## ABOUT
 
-### ERNIS KELDIBEKOV
+**I'm Ernis.**
 
-Interested in web development, modern interfaces and creative digital experiences.
+A beginner developer exploring the intersection of technology, design and creativity.
 
-**FOCUS** — Web Development
+I believe great digital experiences come from attention to detail, curiosity and continuous experimentation.
 
-**MINDSET** — Learn. Build. Improve.
-
-</div>
+> Make it simple. Make it meaningful. Make it different.
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=%5B+02+%5D+TECHNOLOGIES" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=23&duration=2200&pause=800&color=315BDB&center=true&vCenter=true&width=550&lines=MY+CREATIVE+TOOLKIT;TOOLS+OF+MY+TRADE;LEARN.+EXPERIMENT.+CREATE](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=23\&duration=2200\&pause=800\&color=315BDB\&center=true\&vCenter=true\&width=550\&lines=MY+CREATIVE+TOOLKIT;TOOLS+OF+MY+TRADE;LEARN.+EXPERIMENT.+CREATE)." />
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark&perline=6" />
+\<img src="[https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=light&perline=6](https://skillicons.dev/icons?i=html,css,js,git,github,vscode\&theme=light\&perline=6)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&size=14&duration=2500&pause=1000&color=818CF8&center=true&vCenter=true&width=450&lines=CODE+IS+MY+CREATIVE+SPACE;ALWAYS+EXPLORING+NEW+IDEAS" />
+\<sub>HTML / CSS / JAVASCRIPT / GIT / GITHUB / VSCODE\</sub>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+## SELECTED WORK
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=1000&color=818CF8&center=true&vCenter=true&width=500&lines=%5B+03+%5D+MY+PROJECTS" />
+\<div align="center">
 
-</div>
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&duration=2000&pause=800&color=F07848&center=true&vCenter=true&width=500&lines=IDEAS+INTO+REALITY;PROJECTS+IN+PROGRESS](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=20\&duration=2000\&pause=800\&color=F07848\&center=true\&vCenter=true\&width=500\&lines=IDEAS+INTO+REALITY;PROJECTS+IN+PROGRESS)" />
 
-<table>
-<tr>
-<td align="center" width="50%">
+\</div>
 
-### CARGO
+\<table>
+\<tr>
+\<td width="50%" align="center">
+
+**01 — CARGO**
 
 Modern logistics website.
 
-**WEB DEVELOPMENT**
+`WEB DESIGN`
 
-</td>
-<td align="center" width="50%">
+`DEVELOPMENT`
 
-### CREATIVE WEB
+\</td>
+\<td width="50%" align="center">
 
-Modern interfaces and experiments.
+**02 — NEXT PROJECT**
 
-**DESIGN & CODE**
+More creative experiments coming soon.
 
-</td>
-</tr>
-</table>
+`EXPLORATION`
 
----
+`INNOVATION`
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=%5B+04+%5D+GITHUB+ACTIVITY" />
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=keldibekov-10&theme=transparent&hide_border=true&background=080B18&ring=818CF8&fire=A78BFA&currStreakLabel=818CF8&sideLabels=FFFFFF&dates=9CA3AF" width="95%" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=keldibekov-10&bg_color=080B18&color=818CF8&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=1000&color=818CF8&center=true&vCenter=true&width=550&lines=THANKS+FOR+VISITING;SEE+YOU+IN+THE+NEXT+PROJECT" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=23&duration=2200&pause=800&color=315BDB&center=true&vCenter=true&width=550&lines=THE+GITHUB+CANVAS;MY+DEVELOPMENT+JOURNEY;EVERY+COMMIT+COUNTS](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=23\&duration=2200\&pause=800\&color=315BDB\&center=true\&vCenter=true\&width=550\&lines=THE+GITHUB+CANVAS;MY+DEVELOPMENT+JOURNEY;EVERY+COMMIT+COUNTS)." />
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:3730A3,100:080B18&height=150&section=footer&animation=twinkling" width="100%" />
+\<img src="[https://github-readme-stats.vercel.app/api?username=keldibekov-10&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=315BDB&icon_color=F07848&text_color=191919](https://github-readme-stats.vercel.app/api?username=keldibekov-10\&show_icons=true\&hide_border=true\&bg_color=FFFFFF\&title_color=315BDB\&icon_color=F07848\&text_color=191919)" width="95%" />
 
-</div>
+\<br/>\<br/>
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=keldibekov-10&bg_color=FFFFFF&color=191919&line=315BDB&point=F07848&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=keldibekov-10\&bg_color=FFFFFF\&color=191919\&line=315BDB\&point=F07848\&area=true\&hide_border=true)" width="100%" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=23&duration=1800&pause=700&color=315BDB&center=true&vCenter=true&width=600&lines=THANK+YOU+FOR+STOPPING+BY.;STAY+CURIOUS.;KEEP+CREATING](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=23\&duration=1800\&pause=700\&color=315BDB\&center=true\&vCenter=true\&width=600\&lines=THANK+YOU+FOR+STOPPING+BY.;STAY+CURIOUS.;KEEP+CREATING)." />
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/keldibekov-10](https://github.com/keldibekov-10)">
+\<img src="[https://img.shields.io/badge/EXPLORE_MY_GITHUB-191919?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/EXPLORE_MY_GITHUB-191919?style=for-the-badge\&logo=github\&logoColor=FFFFFF)" />
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FFFFFF,50\:E9EDFF,100\:FFFFFF&height=140&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0\:FFFFFF,50\:E9EDFF,100\:FFFFFF\&height=140\&section=footer\&animation=twinkling)" width="100%"/>
+
+\<sub>ERNIS KELDIBEKOV · 2026\</sub>
+
+\</div>
